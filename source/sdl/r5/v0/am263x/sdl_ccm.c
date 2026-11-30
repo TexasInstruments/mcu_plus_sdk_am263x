@@ -44,6 +44,14 @@
 /* ========================================================================== */
 volatile bool Erroresm = false;
 volatile SDL_CCM_Inst CCMInstance = 0u;
+/**
+ * \brief   This API is used to get the base address of the instance.
+ */
+static const uint32_t SDL_CCM_baseAddress[SDL_CCM_MAX_INSTANCE] =
+{
+    SDL_R5SS0_CCMR_U_BASE,
+    SDL_R5SS1_CCMR_U_BASE,
+};
 /* ========================================================================== */
 /*                             Macros                                 */
 /* ========================================================================== */
