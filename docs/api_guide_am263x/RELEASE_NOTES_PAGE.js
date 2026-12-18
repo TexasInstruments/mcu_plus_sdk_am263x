@@ -1,5 +1,57 @@
 var RELEASE_NOTES_PAGE =
 [
+    [ "Release Notes 27.00.00.STS", "RELEASE_NOTES_27_00_00_PAGE.html", [
+      [ "New in this Release", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md621", null ],
+      [ "Device and Validation Information", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md622", null ],
+      [ "Dependent Tools and Compiler Information", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md623", null ],
+      [ "Key Features", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md624", [
+        [ "Experimental Features", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md625", null ],
+        [ "OS Kernel", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md626", null ],
+        [ "Driver Porting Layer (DPL)", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md627", null ],
+        [ "Secondary Bootloader (SBL)", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md628", null ],
+        [ "SOC Device Drivers", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md629", null ],
+        [ "Board Device Drivers", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md630", null ],
+        [ "CMSIS", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md631", null ],
+        [ "Ethernet and Networking", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md632", null ],
+        [ "Demos", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md633", null ],
+        [ "Safety Diagnostic Library", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md634", null ]
+      ] ],
+      [ "Fixed Issues", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md635", null ],
+      [ "Known Issues", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md636", null ],
+      [ "Errata", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md637", null ],
+      [ "Limitations", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md638", null ],
+      [ "Release Types", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md639", [
+        [ "How to Identify Release Type", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md640", null ],
+        [ "EA (Early Adopter)", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md641", null ],
+        [ "STS (Short Term Support)", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md642", null ],
+        [ "LTS (Long Term Support)", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md643", null ],
+        [ "Release Type Comparison", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md644", null ]
+      ] ],
+      [ "CI/CD Strategy", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md645", null ],
+      [ "Software Bill of Materials", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md646", null ],
+      [ "Upgrade and Compatibility Information", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md647", [
+        [ "Compiling examples in MacOS machines", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md648", null ],
+        [ "RPRC Image format is Deprecated and Corresponding SBL's are also removed from SDK", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md649", null ],
+        [ "Module clock configuration through Clock Tree", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md650", null ],
+        [ "Migrating back from CCS Theia to CCS Eclipse", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md651", [
+          [ "Importing and Building in Eclipse", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md652", null ],
+          [ "CCS SBL Loading", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md653", null ]
+        ] ],
+        [ "Migrating examples to 11.00.00 from older versions", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md654", [
+          [ "Makefile Changes", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md655", [
+            [ "Library Name change on makefile and CCS projects", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md656", null ],
+            [ "OS define on makefile and CCS projects", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md657", null ]
+          ] ]
+        ] ],
+        [ "SDL PBIST Self test", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md658", null ],
+        [ "SDL STC Configuration", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md659", null ],
+        [ "SDL Handler API name update", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md660", null ],
+        [ "SDL MMR Control", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md661", null ],
+        [ "Compiler Options", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md662", null ],
+        [ "SOC Device Drivers", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md663", null ],
+        [ "Ethernet and Networking", "RELEASE_NOTES_27_00_00_PAGE.html#autotoc_md664", null ]
+      ] ]
+    ] ],
     [ "Release Notes 26.01.00.LTS", "RELEASE_NOTES_26_01_00_PAGE.html", [
       [ "New in this Release", "RELEASE_NOTES_26_01_00_PAGE.html#autotoc_md577", null ],
       [ "Device and Validation Information", "RELEASE_NOTES_26_01_00_PAGE.html#autotoc_md578", null ],

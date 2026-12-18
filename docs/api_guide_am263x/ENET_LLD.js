@@ -3,9 +3,9 @@ var ENET_LLD =
     [ "Enet LLD Introduction", "enetlld_top.html", [
       [ "Introduction", "enetlld_top.html#enetlld_intro", null ],
       [ "Application Programming Interface", "enetlld_top.html#enetlld_api_overview", [
-        [ "Control path API", "enetlld_top.html#autotoc_md1543", null ],
-        [ "Data path (DMA) API", "enetlld_top.html#autotoc_md1544", null ],
-        [ "Life cycle of an Enet LLD based application", "enetlld_top.html#autotoc_md1545", null ]
+        [ "Control path API", "enetlld_top.html#autotoc_md1587", null ],
+        [ "Data path (DMA) API", "enetlld_top.html#autotoc_md1588", null ],
+        [ "Life cycle of an Enet LLD based application", "enetlld_top.html#autotoc_md1589", null ]
       ] ],
       [ "Enet Peripherals", "enetlld_top.html#enetlld_enetpers", [
         [ "CPSW Peripheral", "enetlld_top.html#enetper_cpsw", null ]
@@ -42,8 +42,8 @@ var ENET_LLD =
         [ "Init Sequence", "enet_integration_guide_top.html#enet_init_sequence", null ],
         [ "Peripheral Open Sequence", "enet_integration_guide_top.html#enet_open_sequence", null ],
         [ "Port Open Sequence", "enet_integration_guide_top.html#enet_openport_sequence", [
-          [ "MAC-PHY link", "enet_integration_guide_top.html#autotoc_md1546", null ],
-          [ "MAC-to-MAC link", "enet_integration_guide_top.html#autotoc_md1547", null ]
+          [ "MAC-PHY link", "enet_integration_guide_top.html#autotoc_md1590", null ],
+          [ "MAC-to-MAC link", "enet_integration_guide_top.html#autotoc_md1591", null ]
         ] ],
         [ "Packet Send/Receive Sequence", "enet_integration_guide_top.html#enet_pktrxtx_sequence", null ],
         [ "IOCTL Sequence", "enet_integration_guide_top.html#enet_ioctl_sequence", null ],
@@ -54,90 +54,90 @@ var ENET_LLD =
       ] ]
     ] ],
     [ "MDIO Manual Mode Enablement", "enetmdio_manualmode.html", [
-      [ "Workaround for details errata i2329-MDIO interface corruption and its impact:", "enetmdio_manualmode.html#autotoc_md1549", null ],
-      [ "Limitations", "enetmdio_manualmode.html#autotoc_md1550", null ],
-      [ "Not supported MDIO IOCTL APIs in MDIO Manual mode", "enetmdio_manualmode.html#autotoc_md1551", null ]
+      [ "Workaround for details errata i2329-MDIO interface corruption and its impact:", "enetmdio_manualmode.html#autotoc_md1593", null ],
+      [ "Limitations", "enetmdio_manualmode.html#autotoc_md1594", null ],
+      [ "Not supported MDIO IOCTL APIs in MDIO Manual mode", "enetmdio_manualmode.html#autotoc_md1595", null ]
     ] ],
     [ "MDIO PHY Register Access - Clause45 Support", "enet_mdio_clause45_support.html", [
-      [ "Overview", "enet_mdio_clause45_support.html#autotoc_md1552", null ],
-      [ "Background", "enet_mdio_clause45_support.html#autotoc_md1553", [
-        [ "Clause 22 v/s Clause 45", "enet_mdio_clause45_support.html#autotoc_md1554", null ],
-        [ "MMD (Management/MDIO Manageable Device) : Required for Clause45 support", "enet_mdio_clause45_support.html#autotoc_md1555", null ]
+      [ "Overview", "enet_mdio_clause45_support.html#autotoc_md1596", null ],
+      [ "Background", "enet_mdio_clause45_support.html#autotoc_md1597", [
+        [ "Clause 22 v/s Clause 45", "enet_mdio_clause45_support.html#autotoc_md1598", null ],
+        [ "MMD (Management/MDIO Manageable Device) : Required for Clause45 support", "enet_mdio_clause45_support.html#autotoc_md1599", null ]
       ] ],
-      [ "Implementation Requirements", "enet_mdio_clause45_support.html#autotoc_md1556", null ],
-      [ "Implementation Steps", "enet_mdio_clause45_support.html#autotoc_md1557", [
-        [ "Step-1: Modify PHY Driver code with the MMD register as an input argument", "enet_mdio_clause45_support.html#autotoc_md1558", null ],
-        [ "Step-2: Update EnetPhy Configuration", "enet_mdio_clause45_support.html#autotoc_md1559", null ],
-        [ "Step-3: Common PHY registers access, such as PHY alive, PHY link status, etc uses Clause 22 in order to suport backward compatibility. Replace them with Clause 45 support", "enet_mdio_clause45_support.html#autotoc_md1560", null ]
+      [ "Implementation Requirements", "enet_mdio_clause45_support.html#autotoc_md1600", null ],
+      [ "Implementation Steps", "enet_mdio_clause45_support.html#autotoc_md1601", [
+        [ "Step-1: Modify PHY Driver code with the MMD register as an input argument", "enet_mdio_clause45_support.html#autotoc_md1602", null ],
+        [ "Step-2: Update EnetPhy Configuration", "enet_mdio_clause45_support.html#autotoc_md1603", null ],
+        [ "Step-3: Common PHY registers access, such as PHY alive, PHY link status, etc uses Clause 22 in order to suport backward compatibility. Replace them with Clause 45 support", "enet_mdio_clause45_support.html#autotoc_md1604", null ]
       ] ],
-      [ "Detailed API Reference", "enet_mdio_clause45_support.html#autotoc_md1561", [
-        [ "Clause 45 Read Operation", "enet_mdio_clause45_support.html#autotoc_md1562", null ],
-        [ "Clause 45 Write Operation", "enet_mdio_clause45_support.html#autotoc_md1563", null ],
-        [ "Clause 45 Read-Modify-Write Operation", "enet_mdio_clause45_support.html#autotoc_md1564", null ]
+      [ "Detailed API Reference", "enet_mdio_clause45_support.html#autotoc_md1605", [
+        [ "Clause 45 Read Operation", "enet_mdio_clause45_support.html#autotoc_md1606", null ],
+        [ "Clause 45 Write Operation", "enet_mdio_clause45_support.html#autotoc_md1607", null ],
+        [ "Clause 45 Read-Modify-Write Operation", "enet_mdio_clause45_support.html#autotoc_md1608", null ]
       ] ],
-      [ "Key Parameters Explained", "enet_mdio_clause45_support.html#autotoc_md1565", null ],
-      [ "Current Limitations", "enet_mdio_clause45_support.html#autotoc_md1566", null ],
-      [ "Summary", "enet_mdio_clause45_support.html#autotoc_md1567", null ],
-      [ "Limitations", "enet_mdio_clause45_support.html#autotoc_md1568", null ]
+      [ "Key Parameters Explained", "enet_mdio_clause45_support.html#autotoc_md1609", null ],
+      [ "Current Limitations", "enet_mdio_clause45_support.html#autotoc_md1610", null ],
+      [ "Summary", "enet_mdio_clause45_support.html#autotoc_md1611", null ],
+      [ "Limitations", "enet_mdio_clause45_support.html#autotoc_md1612", null ]
     ] ],
     [ "Version Updates from earlier SDKs to Latest", "enet_mcupsdk_10_00_update.html", [
-      [ "While upgrading from 11.01 or earlier to latest SDK", "enet_mcupsdk_10_00_update.html#autotoc_md1569", [
-        [ "Change Set", "enet_mcupsdk_10_00_update.html#autotoc_md1570", [
-          [ "Change-1 Description", "enet_mcupsdk_10_00_update.html#autotoc_md1571", null ],
-          [ "Change-1 Impact", "enet_mcupsdk_10_00_update.html#autotoc_md1572", null ],
-          [ "Change-2 Description", "enet_mcupsdk_10_00_update.html#autotoc_md1573", null ],
-          [ "Change-2 Impact", "enet_mcupsdk_10_00_update.html#autotoc_md1574", null ]
+      [ "While upgrading from 11.01 or earlier to latest SDK", "enet_mcupsdk_10_00_update.html#autotoc_md1613", [
+        [ "Change Set", "enet_mcupsdk_10_00_update.html#autotoc_md1614", [
+          [ "Change-1 Description", "enet_mcupsdk_10_00_update.html#autotoc_md1615", null ],
+          [ "Change-1 Impact", "enet_mcupsdk_10_00_update.html#autotoc_md1616", null ],
+          [ "Change-2 Description", "enet_mcupsdk_10_00_update.html#autotoc_md1617", null ],
+          [ "Change-2 Impact", "enet_mcupsdk_10_00_update.html#autotoc_md1618", null ]
         ] ]
       ] ],
-      [ "While upgrading from 11.00 SDK to 11.01 SDK", "enet_mcupsdk_10_00_update.html#autotoc_md1575", [
-        [ "Change Set", "enet_mcupsdk_10_00_update.html#autotoc_md1576", [
-          [ "Change-1 Description", "enet_mcupsdk_10_00_update.html#autotoc_md1577", null ]
+      [ "While upgrading from 11.00 SDK to 11.01 SDK", "enet_mcupsdk_10_00_update.html#autotoc_md1619", [
+        [ "Change Set", "enet_mcupsdk_10_00_update.html#autotoc_md1620", [
+          [ "Change-1 Description", "enet_mcupsdk_10_00_update.html#autotoc_md1621", null ]
         ] ]
       ] ],
-      [ "While upgrading from 10.00 SDK", "enet_mcupsdk_10_00_update.html#autotoc_md1578", [
-        [ "Change Set", "enet_mcupsdk_10_00_update.html#autotoc_md1579", [
-          [ "Change-1 Description", "enet_mcupsdk_10_00_update.html#autotoc_md1580", null ],
-          [ "Change-1 Impact", "enet_mcupsdk_10_00_update.html#autotoc_md1581", null ],
-          [ "Change-1 Solution", "enet_mcupsdk_10_00_update.html#autotoc_md1582", null ],
-          [ "Change-2 Description", "enet_mcupsdk_10_00_update.html#autotoc_md1583", null ],
-          [ "Change-2 Impact", "enet_mcupsdk_10_00_update.html#autotoc_md1584", null ],
-          [ "Change-2 Solution", "enet_mcupsdk_10_00_update.html#autotoc_md1585", null ]
+      [ "While upgrading from 10.00 SDK", "enet_mcupsdk_10_00_update.html#autotoc_md1622", [
+        [ "Change Set", "enet_mcupsdk_10_00_update.html#autotoc_md1623", [
+          [ "Change-1 Description", "enet_mcupsdk_10_00_update.html#autotoc_md1624", null ],
+          [ "Change-1 Impact", "enet_mcupsdk_10_00_update.html#autotoc_md1625", null ],
+          [ "Change-1 Solution", "enet_mcupsdk_10_00_update.html#autotoc_md1626", null ],
+          [ "Change-2 Description", "enet_mcupsdk_10_00_update.html#autotoc_md1627", null ],
+          [ "Change-2 Impact", "enet_mcupsdk_10_00_update.html#autotoc_md1628", null ],
+          [ "Change-2 Solution", "enet_mcupsdk_10_00_update.html#autotoc_md1629", null ]
         ] ]
       ] ],
-      [ "While upgrading from 09.02 SDK or earlier", "enet_mcupsdk_10_00_update.html#autotoc_md1586", [
-        [ "Change-1 Description", "enet_mcupsdk_10_00_update.html#autotoc_md1587", null ],
-        [ "Change-1 Impact", "enet_mcupsdk_10_00_update.html#autotoc_md1588", null ],
-        [ "Change-1 Solution", "enet_mcupsdk_10_00_update.html#autotoc_md1589", [
-          [ "Option 1:", "enet_mcupsdk_10_00_update.html#autotoc_md1590", null ],
-          [ "Option 2:", "enet_mcupsdk_10_00_update.html#autotoc_md1591", null ]
+      [ "While upgrading from 09.02 SDK or earlier", "enet_mcupsdk_10_00_update.html#autotoc_md1630", [
+        [ "Change-1 Description", "enet_mcupsdk_10_00_update.html#autotoc_md1631", null ],
+        [ "Change-1 Impact", "enet_mcupsdk_10_00_update.html#autotoc_md1632", null ],
+        [ "Change-1 Solution", "enet_mcupsdk_10_00_update.html#autotoc_md1633", [
+          [ "Option 1:", "enet_mcupsdk_10_00_update.html#autotoc_md1634", null ],
+          [ "Option 2:", "enet_mcupsdk_10_00_update.html#autotoc_md1635", null ]
         ] ],
-        [ "Change-2 Description", "enet_mcupsdk_10_00_update.html#autotoc_md1592", null ],
-        [ "Change-2 Impact", "enet_mcupsdk_10_00_update.html#autotoc_md1593", null ],
-        [ "Change-2 Solution", "enet_mcupsdk_10_00_update.html#autotoc_md1594", null ]
+        [ "Change-2 Description", "enet_mcupsdk_10_00_update.html#autotoc_md1636", null ],
+        [ "Change-2 Impact", "enet_mcupsdk_10_00_update.html#autotoc_md1637", null ],
+        [ "Change-2 Solution", "enet_mcupsdk_10_00_update.html#autotoc_md1638", null ]
       ] ]
     ] ],
     [ "Ethernet Performance on AM263x", "enetlld_performance.html", [
-      [ "Introduction", "enetlld_performance.html#autotoc_md1604", null ],
-      [ "Setup Details", "enetlld_performance.html#autotoc_md1605", null ],
-      [ "Library Memory Footprint - Cpsw, Lwip, Gptp", "enetlld_performance.html#autotoc_md1606", [
-        [ "Library Sizes - Per usecase (Without LTO)", "enetlld_performance.html#autotoc_md1607", null ]
+      [ "Introduction", "enetlld_performance.html#autotoc_md1648", null ],
+      [ "Setup Details", "enetlld_performance.html#autotoc_md1649", null ],
+      [ "Library Memory Footprint - Cpsw, Lwip, Gptp", "enetlld_performance.html#autotoc_md1650", [
+        [ "Library Sizes - Per usecase (Without LTO)", "enetlld_performance.html#autotoc_md1651", null ]
       ] ],
-      [ "Layer 2 Performance", "enetlld_performance.html#autotoc_md1608", [
-        [ "Configuration Details", "enetlld_performance.html#autotoc_md1609", null ],
-        [ "Layer 2 Latency", "enetlld_performance.html#autotoc_md1610", null ],
-        [ "Layer 2 Throughput", "enetlld_performance.html#autotoc_md1611", null ],
-        [ "Forwarding Latency", "enetlld_performance.html#autotoc_md1612", null ]
+      [ "Layer 2 Performance", "enetlld_performance.html#autotoc_md1652", [
+        [ "Configuration Details", "enetlld_performance.html#autotoc_md1653", null ],
+        [ "Layer 2 Latency", "enetlld_performance.html#autotoc_md1654", null ],
+        [ "Layer 2 Throughput", "enetlld_performance.html#autotoc_md1655", null ],
+        [ "Forwarding Latency", "enetlld_performance.html#autotoc_md1656", null ]
       ] ],
-      [ "gPTP Performance", "enetlld_performance.html#autotoc_md1613", null ],
-      [ "TCP/IP Performance", "enetlld_performance.html#autotoc_md1614", [
-        [ "Configuration Details", "enetlld_performance.html#autotoc_md1615", [
-          [ "TCP Throughput", "enetlld_performance.html#autotoc_md1616", null ],
-          [ "UDP Throughput", "enetlld_performance.html#autotoc_md1617", null ]
+      [ "gPTP Performance", "enetlld_performance.html#autotoc_md1657", null ],
+      [ "TCP/IP Performance", "enetlld_performance.html#autotoc_md1658", [
+        [ "Configuration Details", "enetlld_performance.html#autotoc_md1659", [
+          [ "TCP Throughput", "enetlld_performance.html#autotoc_md1660", null ],
+          [ "UDP Throughput", "enetlld_performance.html#autotoc_md1661", null ]
         ] ]
       ] ],
-      [ "Ether-Ring Performance", "enetlld_performance.html#autotoc_md1618", null ],
-      [ "Ether-Ring Round Trip Latency with CAN(Vehicle) traffic", "enetlld_performance.html#autotoc_md1619", null ],
-      [ "See Also", "enetlld_performance.html#autotoc_md1620", null ]
+      [ "Ether-Ring Performance", "enetlld_performance.html#autotoc_md1662", null ],
+      [ "Ether-Ring Round Trip Latency with CAN(Vehicle) traffic", "enetlld_performance.html#autotoc_md1663", null ],
+      [ "See Also", "enetlld_performance.html#autotoc_md1664", null ]
     ] ],
     [ "Enet EST/TAS Support", "enet_tas_top.html", [
       [ "Introduction", "enet_tas_top.html#enet_est_intro", [
@@ -172,18 +172,18 @@ var ENET_LLD =
       [ "External PHY management", "enet_migration_guide_top.html#ExternalPhyManagement", null ],
       [ "Tuning memory usage of enet driver for non-lwip apps", "enet_migration_guide_top.html#MemoryTuningNonLwip", null ],
       [ "Tuning memory usage of enet driver for lwip apps", "enet_migration_guide_top.html#MemoryTuningLwip", null ],
-      [ "Compatibilty Breaks During MCU+ SDK Version Update", "enet_migration_guide_top.html#autotoc_md1602", [
-        [ "Updating to version 10.00", "enet_migration_guide_top.html#autotoc_md1603", null ]
+      [ "Compatibilty Breaks During MCU+ SDK Version Update", "enet_migration_guide_top.html#autotoc_md1646", [
+        [ "Updating to version 10.00", "enet_migration_guide_top.html#autotoc_md1647", null ]
       ] ]
     ] ],
     [ "Ethernet Packet Pool Allocation Guidelines", "PACKETPOOL_CONFIG_TOP.html", null ],
     [ "Ether-Ring Overview", "ETHERRING_OVERVIEW.html", [
-      [ "Software Architecture", "ETHERRING_OVERVIEW.html#autotoc_md1621", null ],
-      [ "CAN to Ethernet Traffic Simulation", "ETHERRING_OVERVIEW.html#autotoc_md1622", null ],
-      [ "Packet Duplication on Transmission", "ETHERRING_OVERVIEW.html#autotoc_md1623", null ],
-      [ "Software Assistance on Transmission side", "ETHERRING_OVERVIEW.html#autotoc_md1624", null ],
-      [ "Software Assistance on Reception side", "ETHERRING_OVERVIEW.html#autotoc_md1625", null ],
-      [ "Duplicate packet Rejection on Reception side(Duplicate Packet Rejection)", "ETHERRING_OVERVIEW.html#autotoc_md1626", null ]
+      [ "Software Architecture", "ETHERRING_OVERVIEW.html#autotoc_md1665", null ],
+      [ "CAN to Ethernet Traffic Simulation", "ETHERRING_OVERVIEW.html#autotoc_md1666", null ],
+      [ "Packet Duplication on Transmission", "ETHERRING_OVERVIEW.html#autotoc_md1667", null ],
+      [ "Software Assistance on Transmission side", "ETHERRING_OVERVIEW.html#autotoc_md1668", null ],
+      [ "Software Assistance on Reception side", "ETHERRING_OVERVIEW.html#autotoc_md1669", null ],
+      [ "Duplicate packet Rejection on Reception side(Duplicate Packet Rejection)", "ETHERRING_OVERVIEW.html#autotoc_md1670", null ]
     ] ],
     [ "Ethernet interface (RGMII / MII) selection", "enet_interface_selection.html", null ]
 ];
